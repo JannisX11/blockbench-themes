@@ -1,0 +1,41 @@
+/*
+name: Mauve
+author: Darezk
+version: 1.0.0
+borders: true
+*/
+body {
+	--color-ui: #3d3145;
+	--color-back: #29232e;
+	--color-dark: #29232e;
+	--color-border: #000000;
+	--color-selected: #7e5782;
+	--color-elevated: #29232e;
+	--color-button: #29232e;
+	--color-bright_ui: #3d3145;
+	--color-accent: #7e5782;
+	--color-frame: #29232e;
+	--color-text: #dfcce1;
+	--color-light: #fef1ff;
+	--color-accent_text: #dfcce1;
+	--color-bright_ui_text: #dfcce1;
+	--color-subtle_text: #968593;
+	--color-grid: #29232e;
+	--color-wireframe: #29232e;
+	--color-checkerboard: #968593;
+}
+/*
+* Mauve | By Darezk
+*/
+
+/* Font import */@import url("https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap");
+/* @font-face declarations (local fallback) */@font-face {  font-family: "PT Serif";  src: local("PT Serif"), url("https://fonts.gstatic.com/s/ptserif/v18/EJRVQgYoZZY2vCFuvDFRxL6ddjb-.woff2") format("woff2");  font-weight: 400;  font-style: normal;  font-display: swap;}
+@font-face {  font-family: "PT Serif";  src: local("PT Serif Bold"), url("https://fonts.gstatic.com/s/ptserif/v18/EJRSQgYoZZY2vCFuvAnt65qVXSr3pNNB.woff2") format("woff2");  font-weight: 700;  font-style: normal;  font-display: swap;}
+/* Font variables */body {  --font-main: "PT Serif", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", sans-serif;  --font-headline: "PT Serif", Georgia, "Times New Roman", serif;  --font-code: "SF Mono", ui-monospace, Menlo, Consolas, monospace;  font-family: var(--font-main);  font-size: 14px;  -webkit-font-smoothing: antialiased;  font-weight: 400; /* Main font: Regular */}
+/* Headline */h1, h2, h3, h4, h5, h6,.dialog_handle,#start_screen h1,#start_screen h2,#start_screen h3 {  font-family: var(--font-headline);  font-weight: 700; /* Bold */  letter-spacing: -.015em;  color: var(--color-light);}
+.dialog_handle .dialog_title {  font-family: inherit;}
+dialog h2 {  font-family: var(--font-main);  font-weight: 500;  font-size: 20px;  letter-spacing: -.01em;  color: var(--color-light);}
+/* Body / main text */body,button,input[type=text],input[type=number],input[type=search],textarea,.panel_tab_list > .panel_handle,.outliner_object,.contextMenu,.contextMenu li,.tooltip,.toast_notification,li.menu_bar_point,#tab_bar .project_tab,#mode_selector > li {  font-family: var(--font-main);  font-weight: 400; /* Regular */}
+/* Code text */.markdown code,dialog p > code,.prism-editor-wrapper {  font-family: var(--font-code);  font-size: .9em;}
+/* Bold helper */strong, b {  font-weight: 700;}
+/* Utilities */.font-main {  font-family: var(--font-main);  font-weight: 400;}.font-headline {  font-family: var(--font-headline);  font-weight: 700;}
